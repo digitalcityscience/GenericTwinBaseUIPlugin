@@ -62,6 +62,9 @@ public:
 	UPROPERTY(BlueprintReadonly, Category = Default)
 	bool	AsSlider = false;
 
+	UPROPERTY(BlueprintReadonly, Category = Default)
+	bool	IsReadOnly = false;
+
 };
 
 UCLASS(BlueprintType, Blueprintable)
@@ -118,7 +121,7 @@ public:
 	TArray<FString> Value;
 
 	UPROPERTY(BlueprintReadWrite, Category = Default)
-	int32 Index;
+	int32 Index = 0;
 
 };
 
